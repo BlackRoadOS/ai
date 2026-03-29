@@ -1,0 +1,6 @@
+name = "blackroadai-site"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+routes = [
+  { pattern = "blackroadai.com/*", custom_domain = true }
+]
